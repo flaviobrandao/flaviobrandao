@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Olá, eu sou Flavio Brandão
 
-<!--
-**flaviobrandao/flaviobrandao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor web com mais de 15 anos de experiência, especialista em **soluções empresariais complexas** e **integrações entre sistemas**.  
+🎯 Atuo como **líder técnico e consultor**, ajudando empresas a transformar processos em plataformas digitais robustas e escaláveis.
 
-Here are some ideas to get you started:
+## 🌐 Experiência em segmentos
+- **ERP**: desenvolvimento completo de módulos e integrações
+- **Advocacia**: automação e integração de processos online
+- **RH**: sistema de ponto eletrônico em tempo real
+- **Transporte**: importação e distribuição de arquivos EDI
+- **PDV**: implementação de todos os módulos
+- **APIs**: integração entre sistemas heterogêneos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias dominadas
+- **PHP**
+- **SQL** (MySQL, Firebird, SQL Server)
+
+## 📐 Metodologias e técnicas
+- Arquitetura MVC
+- Scrum & Kanban
+- Raciocínio lógico aplicado ao desenvolvimento
+
+## 🚀 O que eu entrego
+- Soluções escaláveis e seguras
+- Integrações entre sistemas legados e modernos
+- Liderança técnica em equipes ágeis
+- Consultoria para otimização de processos digitais
