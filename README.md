@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou Flavio Brandão
+# 👋 Olá, sou Flavio Brandão !
 
 💻 Desenvolvedor web com mais de 15 anos de experiência, especialista em **soluções empresariais complexas** e **integrações entre sistemas**.  
 🎯 Atuo como **líder técnico e consultor**, ajudando empresas a transformar processos em plataformas digitais robustas e escaláveis.
